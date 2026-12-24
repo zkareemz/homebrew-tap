@@ -1,8 +1,8 @@
 class Urakle < Formula
-  desc "Local browser UI for running and chatting with AI coding agent CLIs (Claude Code, Codex, agy)"
+  desc "Local browser UI for running and chatting with AI coding agent CLIs (Claude Code, Codex, agy, OpenCode)"
   homepage "https://github.com/zkareemz/urakle"
-  url "https://github.com/zkareemz/urakle/releases/download/v0.5.9/urakle-0.5.9.tgz"
-  sha256 "5437dcbae3d456dfbf719e2aea9397aa4a3e99454b8f922ec2af08eb538ca0fe"
+  url "https://github.com/zkareemz/urakle/releases/download/v0.5.10/urakle-0.5.10.tgz"
+  sha256 "6b933b06da5c7475d70f398007b19b0f7badb5ce12a9e8ae7e2775a5a75baefa"
   license "MIT"
 
   depends_on "node"
